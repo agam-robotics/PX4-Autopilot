@@ -22,11 +22,22 @@ then
   fi
 fi
 
-External compass on I2C connector
+# External compass on I2C connector
 if ! ist8310 -X -b 4 start
 then
   if ! bmm350 -X -b 4 start
   then
 	  bmm150 -X -b 4 start
   fi
+fi
+
+# External Power Modules on I2C bus 4 connector
+if param compare SENS_EN_INA226 1
+then
+        ina226 -X -b 4 -t 1 -k start
+else
+	if param compare SENS_EN_INA228 1
+	then
+		ina228 -X -b 4 -t 1 -k start
+	fi
 fi
