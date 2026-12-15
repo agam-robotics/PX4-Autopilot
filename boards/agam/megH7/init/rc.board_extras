@@ -13,3 +13,20 @@
 
 # DShot telemetry is always on UART7
 # dshot telemetry -d /dev/ttyS5
+
+# A digital power monitor (INA226/INA228), when enabled, takes over BAT1
+# from the analog power-brick module that rcS already started
+# unconditionally above (since BAT1_SOURCE defaults to Power Module, not
+# External). Stopping it here avoids two publishers racing for the same
+# BAT1/Power-Module uORB slot. If neither is enabled, the analog module
+# is left running as-is.
+if param compare SENS_EN_INA226 1
+then
+	battery_status stop
+fi
+
+if param compare SENS_EN_INA228 1
+
+then
+	battery_status stop
+fi
