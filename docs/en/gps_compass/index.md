@@ -24,6 +24,7 @@ These have been tested by the PX4 dev team, or which are popular within the PX4 
 
 | Device                                                            |     GPS     |          Compass          | [CAN](../dronecan/index.md) | Buzzer / SafeSw / LED | Notes                       |
 | :---------------------------------------------------------------- | :---------: | :-----------------------: | :-------------------------: | :-------------------: | :-------------------------- |
+| [Agam GNSS01 CAN](../dronecan/agam_gnss01.md)                     |     M9N     |          BMM350           |              ✓              |           ✓           | + Baro, IMU                 |
 | [ARK GPS](../dronecan/ark_gps.md)                                 |     M9N     |          BMM150           |              ✓              |           ✓           | + Baro, IMU                 |
 | [ARK DAN GPS](../gps_compass/ark_dan_gps.md)                      |  DAN-F10N   |          IIS2MDC          |                             |           ✓           |                             |
 | [ARK SAM GPS](../gps_compass/ark_sam_gps.md)                      |  SAM-M10Q   |          IIS2MDC          |                             |           ✓           |                             |

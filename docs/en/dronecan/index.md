@@ -42,6 +42,8 @@ Supported hardware includes (this is not an exhaustive list):
   - [RaccoonLab airspeed sensor](https://docs.raccoonlab.co/guide/airspeed/)
   - [Thiemar airspeed sensor](https://github.com/thiemar/airspeed)
 - GNSS receivers for GNSS (GPS, GLONASS, BeiDou, and so on)
+  - [Agam GNSS01 CAN](../dronecan/agam_gnss01.md)
+  - [Agam GNSS02 CAN Plus RTK GNSS](../dronecan/agam_gnss02.md)
   - [ARK GPS](../dronecan/ark_gps.md)
   - [ARK RTK GPS](../dronecan/ark_rtk_gps.md)
   - [CubePilot Here3/Here3+](https://docs.cubepilot.org/here-3-3+/here-3-manual)
@@ -244,7 +246,7 @@ With a u-blox receiver this logs the RF spectrum (UBX-MON-SPAN), the interferenc
 | GPS node          | [GPS_UBX_SPECTRUM](../advanced_config/parameter_reference.md#GPS_UBX_SPECTRUM) | `1` (u-blox MON-SPAN)              |
 | Flight controller | [UAVCAN_SUB_TUN](../advanced_config/parameter_reference.md#UAVCAN_SUB_TUN)     | `1`                                |
 
-`GPS_PUB_TUN` exists only in node firmware built with `CONFIG_UAVCANNODE_TUNNEL` (ARK X20 and ARK GPS), and `GPS_UBX_SPECTRUM` also needs `CONFIG_GPS_UBX_SPAN`.
+`GPS_PUB_TUN` exists only in node firmware built with `CONFIG_UAVCANNODE_TUNNEL` (ARK X20, ARK GPS and Agam GNSS01 CAN), and `GPS_UBX_SPECTRUM` also needs `CONFIG_GPS_UBX_SPAN`.
 `UAVCAN_SUB_TUN` exists only in flight controller firmware built with `CONFIG_UAVCAN_TUNNEL` (ARK flight controllers).
 
 The data is logged as [DronecanTunnel](../msg_docs/DronecanTunnel.md) (`dronecan_tunnel_rx`).

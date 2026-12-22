@@ -23,6 +23,7 @@ It also highlights devices that connect via the CAN bus, and those which support
 
 | Device                                                                                                             |         GPS          | Compass  | [DroneCAN] |              [GPS Yaw]              | PPK |
 | :----------------------------------------------------------------------------------------------------------------- | :------------------: | :------: | :--------: | :---------------------------------: | :-: |
+| [Agam GNSS02 CAN Plus RTK GNSS](../dronecan/agam_gnss02.md)                                                        |         F9P          |  BMM350  |     ✓      |                                     |     |
 | [ARK G5 RTK GPS](../dronecan/ark_g5_rtk_gps.md)                                                                    |    [mosaic-G5 P3]    | IIS2MDC  |     ✓      |                                     |     |
 | [ARK G5 RTK HEADING GPS](../dronecan/ark_g5_rtk_heading_gps.md)                                                    |   [mosaic-G5 P3H]    | IIS2MDC  |     ✓      | [Heading Capability][mosaic-G5 P3H] |     |
 | [ARK RTK GPS](../dronecan/ark_rtk_gps.md)                                                                          |         F9P          |  BMM150  |     ✓      |             [Dual F9P]              |     |
