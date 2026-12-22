@@ -1,0 +1,13 @@
+{
+    "board_id": 1931,
+    "magic": "AGAMFWv1",
+    "description": "Firmware for the Agam GNSS02 CAN Plus board",
+    "image": "",
+    "build_time": 0,
+    "summary": "AGAMGNSS02",
+    "version": "1.0",
+    "image_size": 0,
+    "image_maxsize": 2080768,
+    "git_identity": "",
+    "board_revision": 0
+}
